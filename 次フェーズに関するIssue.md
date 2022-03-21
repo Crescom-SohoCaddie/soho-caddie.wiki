@@ -5,3 +5,4 @@
 - （優先度：低）請求・見積書の一括出力機能 #458 https://github.com/gamasenninn/soho-caddie/issues/458
 - （優先度低）各一覧画面で、表示項目をドラッグで入れ替え可能に #303 https://github.com/gamasenninn/soho-caddie/issues/303
 - 現状はCSV取り込みを一件づつ行うが、運用できるレベルまで行ったら改良する。 #272 https://github.com/gamasenninn/soho-caddie/issues/272
+- ログイン履歴機能の実装 #777 https://github.com/gamasenninn/soho-caddie/issues/777
