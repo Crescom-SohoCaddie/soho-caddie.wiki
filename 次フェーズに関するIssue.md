@@ -7,3 +7,5 @@
 - 現状はCSV取り込みを一件づつ行うが、運用できるレベルまで行ったら改良する。 #272 https://github.com/gamasenninn/soho-caddie/issues/272
 - ログイン履歴機能の実装 #777 https://github.com/gamasenninn/soho-caddie/issues/777
 - 消費税率を編集できるようにする #768 https://github.com/gamasenninn/soho-caddie/issues/768
+- 商品入力時、カテゴリー、単位、メーカー選択での直接入力でDB自動登録を可能とする。 #484 https://github.com/Crescom-SohoCaddie/soho-caddie/issues/484
+- 詳細画面でprev、nextができる機能研究 #171 https://github.com/Crescom-SohoCaddie/soho-caddie/issues/171
