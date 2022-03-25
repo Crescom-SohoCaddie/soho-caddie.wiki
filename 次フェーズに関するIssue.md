@@ -9,3 +9,6 @@
 - 消費税率を編集できるようにする #768 https://github.com/gamasenninn/soho-caddie/issues/768
 - 商品入力時、カテゴリー、単位、メーカー選択での直接入力でDB自動登録を可能とする。 #484 https://github.com/Crescom-SohoCaddie/soho-caddie/issues/484
 - 詳細画面でprev、nextができる機能研究 #171 https://github.com/Crescom-SohoCaddie/soho-caddie/issues/171
+- ロゴのリアルタイム位置変更機能 #912 https://github.com/Crescom-SohoCaddie/soho-caddie/issues/912
+- ロゴ・印鑑サイズはセレクトボックスで選択できるようにする #911 https://github.com/Crescom-SohoCaddie/soho-caddie/issues/911
+- 軽減税率機能 #910 https://github.com/Crescom-SohoCaddie/soho-caddie/issues/910
