@@ -5,7 +5,6 @@
 - （優先度：低）請求・見積書の一括出力機能 #458 https://github.com/gamasenninn/soho-caddie/issues/458
 - （優先度低）各一覧画面で、表示項目をドラッグで入れ替え可能に #303 https://github.com/gamasenninn/soho-caddie/issues/303
 - 現状はCSV取り込みを一件づつ行うが、運用できるレベルまで行ったら改良する。 #272 https://github.com/gamasenninn/soho-caddie/issues/272
-- ログイン履歴機能の実装 #777 https://github.com/gamasenninn/soho-caddie/issues/777
 - 消費税率を編集できるようにする #768 https://github.com/gamasenninn/soho-caddie/issues/768
 - 詳細画面でprev、nextができる機能研究 #171 https://github.com/Crescom-SohoCaddie/soho-caddie/issues/171
 - ロゴのリアルタイム位置変更機能 #912 https://github.com/Crescom-SohoCaddie/soho-caddie/issues/912
