@@ -2,7 +2,6 @@
 
 - 請求・見積書の消費税計算が間違っている。消費税に関しての仕様。 #539 https://github.com/gamasenninn/soho-caddie/issues/539
 - アップロード機能は保存時のみアップロードする事は可能か #726 https://github.com/gamasenninn/soho-caddie/issues/726
-- （優先度：低）請求・見積書の一括出力機能 #458 https://github.com/gamasenninn/soho-caddie/issues/458
 - （優先度低）各一覧画面で、表示項目をドラッグで入れ替え可能に #303 https://github.com/gamasenninn/soho-caddie/issues/303
 - 現状はCSV取り込みを一件づつ行うが、運用できるレベルまで行ったら改良する。 #272 https://github.com/gamasenninn/soho-caddie/issues/272
 - 消費税率を編集できるようにする #768 https://github.com/gamasenninn/soho-caddie/issues/768
