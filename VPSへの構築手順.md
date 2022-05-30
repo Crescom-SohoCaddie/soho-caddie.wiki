@@ -5,3 +5,33 @@
    - 管理画面の「インスタンス作成」でインスタンス作成画面へ
    - OSテンプレートはとりあえずCentOSかUbuntu。Ubuntuは初めからDockerが入ったものを選択できるのでUbuntuがおすすめ。
    - ログイン用認証キーの選択or無ければ作成。
+## VPSへの接続
+- SSHで接続する際は「TeraTerm」などのツールを使った方が良い。無ければDL。Macの場合はTeraTermが無いようなので、ターミナルで行うっぽい。要検証。
+- SSH接続
+   - カゴヤVPSは鍵認証によってログインを行う。よって、TeraTermで鍵のパスを指定してログインを行う。ターミナル等でログインする場合は以下でログインできると思われる。
+      - ssh -i [鍵のパス] root@ip-adress
+## 環境構築
+- GitHubのリポジトリCloneとブランチ切り替え
+   - GitHubのリポジトリをローカルにCloneする。ルートディレクトリで以下コマンド。
+      - git clone [リポジトリURL]
+   - ブランチがdevelopになっているので、mainに切り替える。
+      - git checkout main
+- DockerImageを作成する
+   - Dockerfileのあるディレクトリに移動し、以下のコマンド。
+      - docker build ./ -t [Image名]
+- Dockerコンテナを作成する。
+   - 以下のコマンドでコンテナ作成。
+      - docker run -d -it --name [コンテナ名] -p [ポート番号]:80 [元となるImage名]
+- コンテナに入って初期設定
+   - DBのマイグレーション等を行わなければいけないので、正常にコンテナが作成できているかの確認も含めてコンテナ内部に入る。
+      - docker exec -it [コンテナ名] bash
+   - もし、DBのスキーマが未構成な状態であれば、エントリポイント内で
+      - set FLASK_APP=models.py
+      - flask db init
+      - flask db migrate
+      - flask db upgrade
+   - 初期データが無ければ、エントリポイント内で
+      - python seeder_init.py
+
+<br>
+http://[ip-adress]:[port]で接続
