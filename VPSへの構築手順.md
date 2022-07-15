@@ -15,7 +15,8 @@
 ## 環境構築
 - GitHubのリポジトリCloneとブランチ切り替え
    - GitHubのリポジトリをローカルにCloneする。ルートディレクトリで以下コマンド。
-      - git clone [リポジトリURL]
+      - git clone [リポジトリURL]  
+        (git clone https://github.com/Crescom-SohoCaddie/soho-caddie.git)
    - ブランチがdevelopになっているので、mainに切り替える。
       - git checkout main
 - DockerImageを作成する
@@ -25,17 +26,19 @@
    - 以下のコマンドでコンテナ作成。
       - ~~docker run -d -it --name [コンテナ名] -p [ポート番号]:80 [元となるImage名]~~
    - マウントが必要なので、以下のコマンド
-      - docker run -v [ホスト側パス]:[コンテナ側パス] -d -it --name [コンテナ名] -p [ポート番号]:80 [元となるイメージ名]
+      - docker run -v [ホスト側パス]:[コンテナ側パス] -d -it --name [コンテナ名] -p [ポート番号]:80 [元となるイメージ名]  
+        (docker run -v /root/soho-caddie/app:/app -d -it --name hogecontainer -p 80:80 hogeimage)
 - コンテナに入って初期設定
    - DBのマイグレーション等を行わなければいけないので、正常にコンテナが作成できているかの確認も含めてコンテナ内部に入る。
-      - docker exec -it [コンテナ名] bash
+      - docker exec -it [コンテナ名] bash  
+        (docker exec -it hogecontainer bash)
    - もし、DBのスキーマが未構成な状態であれば、エントリポイント内で
       - set FLASK_APP=models.py
       - flask db init
       - flask db migrate
       - flask db upgrade
    - 初期データが無ければ、エントリポイント内で
-      - python seeder_init.py
+      - python seeder_admin.py
 
 <br>
 http://[ip-adress]:[port]で接続
