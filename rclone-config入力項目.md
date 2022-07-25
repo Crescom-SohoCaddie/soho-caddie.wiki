@@ -147,3 +147,9 @@ C:\Users\m-ono>rclone lsd hoge-vps:/root/
           -1 2022-05-06 14:15:26        -1 .docker  
           -1 2022-07-25 10:18:24        -1 .ssh  
           -1 2022-05-06 14:09:47        -1 hogedir  
+---
+
+## バックアップコマンド
+
+- rclone sync [rclone設定名]:[backup対象path] [backup先ローカルpath] --progress --create-empty-src-dirs  
+ (例) rclone sync test-vps:/root/soho-caddie C:\Users\hogename\Desktop\Caddie-BackUp --progress --create-empty-src-dirs
