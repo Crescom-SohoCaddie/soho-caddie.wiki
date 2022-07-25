@@ -6,6 +6,9 @@
    - Enter passphrase (empty for no passphrase): >enter(skip)
    - Enter same passphrase again: >enter(skip)
 - FTPで秘密鍵の取り出し
+- もし公開鍵がダブるようなら
+   - cat id_rsa.pub >> authorized_keys  
+で公開鍵の合成。
 
 ## rclone config 作成
 
