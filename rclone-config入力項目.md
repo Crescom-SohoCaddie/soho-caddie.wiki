@@ -128,10 +128,9 @@ y/e/d>
 - Current remotes:  
 
 Name                 Type  
-====                 ====  
+  
 hoge-vps             sftp  
 test-vps             sftp  
-
 e)Edit existing remote  
 n)New remote  
 d)Delete remote  
