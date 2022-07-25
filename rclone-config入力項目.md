@@ -132,13 +132,13 @@ Name                 Type
 hoge-vps             sftp  
 test-vps             sftp  
 
-e) Edit existing remote  
-n) New remote  
-d) Delete remote  
-r) Rename remote  
-c) Copy remote  
-s) Set configuration password  
-q) Quit config  
+e)Edit existing remote  
+n)New remote  
+d)Delete remote  
+r)Rename remote  
+c)Copy remote  
+s)Set configuration password  
+q)Quit config  
 e/n/d/r/c/s/q> q  
 ---
 C:\Users\m-ono>rclone lsd hoge-vps:/root/  
