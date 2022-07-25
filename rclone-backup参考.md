@@ -1,3 +1,5 @@
+## rclone config 作成
+
 - Enter name for new remote.  
 name> hoge-vps
    - 設定名入力
@@ -123,23 +125,26 @@ y) Yes this is OK (default)
 e) Edit this remote  
 d) Delete this remote  
 y/e/d>
-   - 省略（省略で確定）
----
-- Current remotes:  
+   - 省略（省略で確定）  
 
+Current remotes:  
+  
 Name                 Type  
   
 hoge-vps             sftp  
 test-vps             sftp  
-e)Edit existing remote  
-n)New remote  
-d)Delete remote  
-r)Rename remote  
-c)Copy remote  
-s)Set configuration password  
-q)Quit config  
+e Edit existing remote  
+n New remote  
+d Delete remote  
+r Rename remote  
+c Copy remote  
+s Set configuration password  
+q Quit config  
 e/n/d/r/c/s/q> q  
 ---
+
+## リモート中身確認
+
 C:\Users\m-ono>rclone lsd hoge-vps:/root/  
           -1 2022-05-06 13:55:02        -1 .ansible  
           -1 2020-08-19 14:34:51        -1 .cache  
