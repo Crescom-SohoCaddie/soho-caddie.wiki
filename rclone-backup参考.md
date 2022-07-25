@@ -3,8 +3,9 @@
    - cd ~/.ssh/
    - ssh-keygen -t rsa
    - Enter file in which to save the key (/root/.ssh/id_rsa): >enter(skip)
-   - Enter passphrase (empty for no passphrase): >enter(skip)
-   - Enter same passphrase again: >enter(skip)
+   - Enter passphrase (empty for no passphrase): [パスワード入力]
+   - Enter same passphrase again: [パスワード入力]  
+   rcloneを使用するためには秘密鍵にパスフレーズが無いとダメみたいなので入力。
 - FTPで秘密鍵の取り出し
 - もし公開鍵がダブるようなら
    - cat id_rsa.pub >> authorized_keys  
