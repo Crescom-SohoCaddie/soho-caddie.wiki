@@ -1,3 +1,12 @@
+## VPS内で鍵の生成
+- 鍵生成
+   - cd ~/.ssh/
+   - ssh-keygen -t rsa
+   - Enter file in which to save the key (/root/.ssh/id_rsa): >enter(skip)
+   - Enter passphrase (empty for no passphrase): >enter(skip)
+   - Enter same passphrase again: >enter(skip)
+- FTPで秘密鍵の取り出し
+
 ## rclone config 作成
 
 - Enter name for new remote.  
