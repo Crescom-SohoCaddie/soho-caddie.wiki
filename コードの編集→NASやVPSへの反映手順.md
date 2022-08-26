@@ -1,5 +1,6 @@
 # コードの編集→NASやVPSへの反映手順
 
+# コード編集
 ## gitによるコード管理に関して
 コードは整合性を取るためにgitで管理しているため、原則としてgitを使用すること
 （主要ブランチ）main:リリース用ブランチ　develop:開発用ブランチ（まだ開発中で、正式に公開したくない環境）
@@ -21,4 +22,19 @@ git checkout -b [ブランチ名] ```で新しくブランチを切る事がで�
 レビュワーから承認を貰ったら自身でmergeを行う。mergeを行う事により、リモートリポジトリのコードが更新される。
 
 ![image](https://user-images.githubusercontent.com/77572073/186829612-c2892634-7440-4d0b-bcad-71e17aa3b8af.png)
+
+#NASやVPSへの反映手順
+- SSHでNASまたはVPSへ入る
+- ``` cd [ローカルリポジトリ名] ```　マウント元のローカルリポジトリ（環境構築時にgit clone したディレクトリ）へ移動
+- ``` git pull origin [対象のリモートリポジトリ名] ``` 　リモートリポジトリ（mainかdevelop）のコードをローカルリポジトリに反映。(NASやVPSのローカル環境に反映)
+- ``` docker restart [コンテナ名] ```　でコンテナを再起動すると、コードの内容がコンテナ内に反映され、最新の状態になる。
+
+## もしrestartしたことによってDBのエラー（対象カラムが見つからないなど）が出るようであれば
+- ``` docker exec -it [対象コンテナ名] bash ``` でエラーが出るコンテナに入る
+- 以下のコードを実行。
+   - ``` set FLASK_APP=models.py ```
+   - ``` flask db migrate ```
+   - ``` flask db upgrade ```
+
+![image](https://user-images.githubusercontent.com/77572073/186830989-07a798c2-0ca7-42a9-9fe3-4f57845eadcd.png)
 
