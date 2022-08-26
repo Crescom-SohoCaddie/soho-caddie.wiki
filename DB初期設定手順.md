@@ -1,4 +1,4 @@
-# VPSへのsoho-caddie構築手順
+# DB初期設定手順
 SohoCaddieをcloneしたばかりの状態だとローカルにDBファイルが無い状態なので、初期設定手順を残す。
 
 - SohoCaddieディレクトリ内のappディレクトリへ移動
